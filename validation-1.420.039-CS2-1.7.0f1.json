@@ -1,0 +1,64 @@
+{
+  "mod": "GPT's Compass by X_Bean_X",
+  "version": "1.420.039",
+  "gameVersion": "1.7.0f1",
+  "referenceGameAssemblySHA256": "7e90cbafeccca140f70e91fd7f57c5c4bda5c1a7797187eb01bc05f6593b2760",
+  "sourceBaseline": "1850465680c2fa13ca3c3e75be5f167abda88b9d",
+  "compiler": "Roslyn with installed CS2 assemblies",
+  "officialPostProcessing": true,
+  "assemblyLoadedAtMainMenu": true,
+  "gameplayScenarioRetested": false,
+  "existingRegressionSuite": false,
+  "releaseArchive": "Compass 1.420.039 Windows.zip",
+  "archiveSHA256": "1769dec6f59684bc7ba69a869253b19037e4c073a4beab36accb88285d0b154e",
+  "files": [
+    {
+      "name": "CockpitDisplay.png",
+      "sha256": "ef738b5369971a1761fc024fbe16620cc9082a6ad4bb71db46fa23173f70bf89"
+    },
+    {
+      "name": "CompassDial.png",
+      "sha256": "a8d10681e4c533082bab5f90f4640a355689e5b39924ea30783474ca6a01f850"
+    },
+    {
+      "name": "EnamelEmblem.png",
+      "sha256": "3b3e695e2603978f4210351aebbe0750206d77003a32e52f9266021a0eacabe0"
+    },
+    {
+      "name": "GTPCompass_win_x86_64.dll",
+      "sha256": "94cf3913e14e320e4044cdf91a3376d425985e76ca297a721c9a7e59a5cd4d8b"
+    },
+    {
+      "name": "GTPCompass.dll",
+      "sha256": "cd08b121882c781e7e7b77e1f814bd430aede696e1d8f795d3ff998fd0024532"
+    },
+    {
+      "name": "IndustrialGauge.png",
+      "sha256": "9b8cfa7fe71a0bb9fe8ac420b3a5c937eb75fe94cfcd1aad0b0339da7ae91f4d"
+    },
+    {
+      "name": "MetroTile.png",
+      "sha256": "9cfe829f90f1dd263d57ad264ae9dbc2c406412a657ae11907c91eb8403da664"
+    },
+    {
+      "name": "NauticalChart.png",
+      "sha256": "7af745950599269889523ad87c04fbe7aba3f4a245f21666f31755a76c99b757"
+    },
+    {
+      "name": "OrbitalHologram.png",
+      "sha256": "59152b916fdbc0d250db38b484b3c382564a77d06b9be229292165ef79b7efa7"
+    },
+    {
+      "name": "PixelLcd.png",
+      "sha256": "1dc5e5281929343e216822c5c15614292fead8e1543693667d9290f5f8884595"
+    },
+    {
+      "name": "StealthMinimal.png",
+      "sha256": "05ff739fafba197676c5bc01a15e5672ecb6b7452ec023a0c8ebac5148cc4783"
+    },
+    {
+      "name": "SurveyorGrid.png",
+      "sha256": "9f4439bbb3ebef50c240f6a25f073e97b6b9b146c731f454cdb0efd83954d321"
+    }
+  ]
+}

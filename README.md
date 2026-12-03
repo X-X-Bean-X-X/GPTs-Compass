@@ -1,5 +1,9 @@
 # GPT's Compass by X_Bean_X
 
+## Compatibility release 1.420.039
+
+Built for Cities: Skylines II 1.7.0f1 on Windows. The existing mod name and settings identifiers carry forward.
+
 See map north and your camera heading in Cities: Skylines II. Keep the compass hovering over the map or anchor it to the toolbar.
 
 <img src="Artwork/Thumbnail.png" width="360" alt="GPT's Compass by X_Bean_X — Brass on Chicago">
